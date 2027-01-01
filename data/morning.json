@@ -1,0 +1,21 @@
+{
+  "_comment": "SAMPLE DATA so you can see the layout. The loop overwrites this file every run.",
+  "date": "Tue 7:00",
+  "agents_running": 36,
+  "what_worked": [
+    {"platform": "tiktok", "title": "VGLI after 60: the price jump nobody warns you about", "views": "48.2k", "detail": "212 comments, 19 'VGLI' DMs", "leads": 14}
+  ],
+  "booked": [
+    {"time": "10:00", "name": "Marcus R.", "note": "VGLI conversion"},
+    {"time": "13:30", "name": "Dana T.", "note": "mortgage protection"},
+    {"time": "16:00", "name": "James K.", "note": "term vs IUL"}
+  ],
+  "funnel": {"leads": 31, "booked": 9, "showed": 7, "apps": 3},
+  "needs_you": [
+    {"text": "Commenter shared a health condition on the living-benefits post — hidden, reply drafted"}
+  ],
+  "waiting": [
+    {"platform": "tiktok", "title": "SGLI ends 120 days after you separate. Then what?"},
+    {"platform": "instagram", "title": "Term vs whole life in 5 slides"}
+  ]
+}

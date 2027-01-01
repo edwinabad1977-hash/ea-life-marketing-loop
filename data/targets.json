@@ -1,0 +1,23 @@
+{
+  "_comment": "Edit these to set what 'working' means. Weekly targets unless noted. Costs are monthly. commission_pct_of_ap is the share of first-year annual premium you expect to earn as commission (set it to your real contract level).",
+  "client_name": "EA Life Solutions",
+  "start_date": "2026-12-01",
+  "costs_monthly": {
+    "system_fee": 497,
+    "gohighlevel": 97,
+    "claude": 100,
+    "video_credits": 50,
+    "ad_spend": 0
+  },
+  "commission_pct_of_ap": 0.80,
+  "kpis": [
+    {"key": "posts_published",      "label": "Posts published",        "target": 5,    "direction": "up",   "unit": "count"},
+    {"key": "avg_reply_minutes",    "label": "Avg reply time",          "target": 60,   "direction": "down", "unit": "minutes"},
+    {"key": "leads",                "label": "New leads",               "target": 10,   "direction": "up",   "unit": "count"},
+    {"key": "booked_calls",         "label": "Booked callbacks",        "target": 5,    "direction": "up",   "unit": "count"},
+    {"key": "show_rate",            "label": "Show rate",               "target": 0.70, "direction": "up",   "unit": "pct"},
+    {"key": "applications",         "label": "Applications",            "target": 2,    "direction": "up",   "unit": "count"},
+    {"key": "annual_premium",       "label": "Annual premium written",  "target": 3000, "direction": "up",   "unit": "usd"},
+    {"key": "cost_per_booked_call", "label": "Cost per booked call",    "target": 50,   "direction": "down", "unit": "usd"}
+  ]
+}
