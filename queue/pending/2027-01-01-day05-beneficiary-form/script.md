@@ -28,4 +28,4 @@ Naming young kids directly can slow things down, so ask an attorney about a trus
 
 Check yours tonight. Follow for tomorrow's brief.
 
-Source on screen (small): VA — SGLI/VGLI beneficiary updates (benefits.va.gov); OPM — FEGLI designation, SF 2823 (opm.gov). Verify before posting.
+Source on screen (small): VA — SGLI/VGLI beneficiary updates (va.gov); OPM — FEGLI beneficiary form SF 2823 (opm.gov).

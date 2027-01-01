@@ -22,4 +22,4 @@ Single, no debt, nobody relying on you? You may not need it yet.
 
 Follow for tomorrow's brief.
 
-Source on screen (small): Pricing factors — NAIC, Life Insurance Buyer's Guide (naic.org). Not opened in this run; verify wording before render.
+Source on screen (small): NAIC, Life Insurance Buyer's Guide (naic.org).
