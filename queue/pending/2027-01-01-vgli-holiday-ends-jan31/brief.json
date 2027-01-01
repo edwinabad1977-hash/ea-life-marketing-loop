@@ -1,0 +1,39 @@
+{
+  "pillar": "Military & veterans",
+  "timely": true,
+  "post_date": "2027-01-06",
+  "deadline": "2027-01-31",
+  "source_question": "Do I have to do anything for the VGLI premium holiday, and what happens in February? (data/insights.json questions, est. 30 mentions)",
+  "format": "talking-head",
+  "platforms": [
+    "tiktok",
+    "instagram_reels",
+    "youtube_shorts",
+    "facebook"
+  ],
+  "avatar": {
+    "look": "Casual, Temecula vineyard",
+    "image_job": "e600016f-043a-4f01-8862-29634364c0ed",
+    "model": "intone",
+    "resolution": "720p",
+    "voice": "e450dbd1-f328-4d01-9024-24b4c88c5f7f"
+  },
+  "spoken_word_count": 61,
+  "spoken_word_limit": "55-63 (lip-sync audio \u226430 s)",
+  "cta": "Comment BRIEF and I'll send you the checklist.",
+  "verify_on_va_gov": [
+    "Holiday runs Nov 1, 2026 \u2013 Jan 31, 2027 and billing resumes after Jan 31 \u2014 verify on VA.gov",
+    "A balance past due from before the holiday must still be paid or coverage lapses after the holiday \u2014 verify on VA.gov (source pages were unreachable this run; known only from search summaries)"
+  ],
+  "sources": [
+    {
+      "claim": "Premium holiday dates; past-due balance must be paid",
+      "source": "VA, VGLI Premium Holiday FAQs",
+      "url": "https://www.benefits.va.gov/insurance/vgli_premium_holiday_faqs.asp",
+      "accessed": "2027-01-01 via search-result summaries only; page unreachable \u2014 verify on VA.gov",
+      "verified": false
+    }
+  ],
+  "not_a_fit": "Tells veterans to keep VGLI until any replacement is in force; no push to drop VGLI.",
+  "compliance_notes": "No premium quoted. No VA/DoD seal, no uniform. Caption adds 'Not affiliated with or endorsed by the VA.' Checklist for BRIEF replies must be drafted and approved before anyone receives it."
+}

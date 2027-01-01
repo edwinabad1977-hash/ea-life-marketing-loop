@@ -1,0 +1,24 @@
+{
+  "pillar": "Policy types explained",
+  "series_day": 4,
+  "post_date": "2027-01-08",
+  "source_question": "Follows the Day 2 objection \"I'll get coverage when I need it\" and the rule never to quote premiums publicly",
+  "format": "carousel",
+  "slides": 7,
+  "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok_photo"
+  ],
+  "cta": "Link in bio \u2014 15-minute callback, no pitch.",
+  "sources": [
+    {
+      "claim": "Age, health, tobacco use, coverage amount and term length affect premium",
+      "source": "NAIC Life Insurance Buyer's Guide",
+      "url": "https://content.naic.org/sites/default/files/publication-lig-lp-life-insurance-buyers-guide.pdf",
+      "accessed": "not accessed in this run \u2014 verify before approval",
+      "verified": false
+    }
+  ],
+  "compliance_notes": "No premium figures. 'usually' used instead of absolutes. Caption asks commenters not to share health info (hard rule 3)."
+}

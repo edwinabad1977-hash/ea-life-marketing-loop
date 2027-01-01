@@ -1,0 +1,33 @@
+{
+  "pillar": "Family protection",
+  "series_day": 2,
+  "post_date": "2027-01-05",
+  "source_question": "Objection from own audience: \"I'll get coverage when I need it\" (data/insights.json own_audience.objections)",
+  "format": "talking-head",
+  "platforms": [
+    "tiktok",
+    "instagram_reels",
+    "youtube_shorts",
+    "facebook"
+  ],
+  "avatar": {
+    "look": "Casual, cozy caf\u00e9 (sitting)",
+    "image_job": "a42039cb-7f91-46b6-94ef-e4e9b60da2db",
+    "model": "intone",
+    "resolution": "720p",
+    "voice": "e450dbd1-f328-4d01-9024-24b4c88c5f7f"
+  },
+  "spoken_word_count": 62,
+  "spoken_word_limit": "55-63 (lip-sync audio \u226430 s)",
+  "not_a_fit": "Says plainly that a single person with no debt and no dependents may not need coverage yet.",
+  "sources": [
+    {
+      "claim": "Premium is based on age and health; coverage depends on underwriting",
+      "source": "NAIC Life Insurance Buyer's Guide",
+      "url": "https://content.naic.org/sites/default/files/publication-lig-lp-life-insurance-buyers-guide.pdf",
+      "accessed": "not accessed in this run \u2014 verify before approval",
+      "verified": false
+    }
+  ],
+  "compliance_notes": "No premium, no promise of approval. 'may not qualify' is stated as a possibility, not a scare line."
+}

@@ -1,0 +1,25 @@
+{
+  "pillar": "Family protection",
+  "series_day": 3,
+  "post_date": "2027-01-07",
+  "source_question": "How much life insurance do I need with kids? 10x income? (data/insights.json questions, est. 25 mentions)",
+  "format": "carousel",
+  "slides": 7,
+  "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok_photo"
+  ],
+  "cta": "Comment BRIEF and I'll send you the checklist.",
+  "not_a_fit": "Caption says no dependents + no debt may mean a small or zero number.",
+  "sources": [
+    {
+      "claim": "DIME (Debt, Income, Mortgage, Education) is a common needs-estimate rule of thumb",
+      "source": "General industry planning method; no stat used",
+      "url": null,
+      "accessed": "n/a \u2014 no numbers cited",
+      "verified": true
+    }
+  ],
+  "compliance_notes": "No premiums, no dollar examples. Worksheet for BRIEF replies must be drafted and approved before sending. Slide 7 carries full disclaimer + license line."
+}

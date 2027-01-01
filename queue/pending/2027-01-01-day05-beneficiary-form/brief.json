@@ -1,0 +1,33 @@
+{
+  "pillar": "Family protection",
+  "series_day": 5,
+  "post_date": "2027-01-09",
+  "source_question": "Competitor gap: 'Beneficiary check after a new baby or divorce' (data/insights.json competitors.gaps)",
+  "format": "talking-head",
+  "production": "film-it-yourself (Edwin, phone) \u2014 no AI avatar, no credits",
+  "target_length_s": 35,
+  "spoken_word_count": 72,
+  "platforms": [
+    "tiktok",
+    "instagram_reels",
+    "youtube_shorts",
+    "facebook"
+  ],
+  "sources": [
+    {
+      "claim": "SGLI/VGLI beneficiaries are updated through VA/milConnect",
+      "source": "VA life insurance pages",
+      "url": "https://www.benefits.va.gov/insurance/",
+      "accessed": "not accessed in this run \u2014 verify",
+      "verified": false
+    },
+    {
+      "claim": "FEGLI beneficiary designation uses SF 2823",
+      "source": "OPM FEGLI",
+      "url": "https://www.opm.gov/healthcare-insurance/life-insurance/",
+      "accessed": "not accessed in this run \u2014 verify",
+      "verified": false
+    }
+  ],
+  "compliance_notes": "'In many cases' qualifies the form-vs-will point (rules vary by state and program). No legal advice: refers to an attorney. No uniform. No minors on camera. No personal info shown."
+}
