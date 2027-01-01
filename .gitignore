@@ -1,3 +1,16 @@
 *.mp4
 *.mp3
 *.ass
+# Public repo: keep client/lead data and run output out of GitHub
+reports/call-briefs/
+reports/morning-*.html
+reports/run-*.md
+reports/dashboard.html
+data/metrics.json
+data/history.json
+data/baseline.json
+data/week.json
+data/insights.json
+data/community-log.json
+data/reply-drafts.md
+clients/
