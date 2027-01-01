@@ -58,8 +58,8 @@ Agent/Task tool, passing only the files they need. Teams hand off through files,
 - **GoHighLevel** (sub-account "Edwin Abad", locationId `sOKr98Hxifh6E7zihpv8`): contacts, tags,
   pipeline "VGLI Inbound", calendar "VGLI Callback - 15 min" (id `5adVwg9pKeNqhBs1kbHv`),
   conversations, social planner, email campaigns.
-- **Higgsfield**: Edwin's avatar (`0980284c-0847-41b1-b12a-c1c561e35668`), cloned voice
-  "Edwin-A-" (`caf6d20f-4546-4996-9094-91394fb788e1`), image/video generation, TikTok publishing.
+- **Higgsfield**: Edwin's avatar looks (ids in `brand/avatars/README.md`; lip-sync model `intone`, 720p, ~203 credits per 30-s clip), cloned voice
+  "Edwin" (`e450dbd1-f328-4d01-9024-24b4c88c5f7f`, voice_type `element`), image/video generation, TikTok publishing.
 - **Web search** for research.
 
 If a connection is missing, the agent writes what it *would* have done to the run log and the loop keeps

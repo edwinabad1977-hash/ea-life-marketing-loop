@@ -3,8 +3,8 @@
 ## Identity
 - Business: EA Life Solutions · Edwin Abad, Independent Life Insurance Agent
 - Site: edwinindlifeagent.com
-- License line (required on ads in California): `CA Lic. #__________` ← Edwin: fill this in once
-- Handle(s): TikTok `@__________` · Instagram `@__________` · YouTube `@__________` · Facebook `__________`
+- License line (required on ads in California): `CA Lic. #4379917`
+- Handle(s): TikTok `@ea.life.agent` · Instagram `@Edthatlifeagent` · YouTube (none yet) · Facebook `Edwin A.`
 
 ## Look
 - Navy `#0B2545` (primary background), deep navy `#1B2A4A`

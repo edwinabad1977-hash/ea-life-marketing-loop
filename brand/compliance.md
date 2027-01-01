@@ -28,7 +28,7 @@ material that names them or their products.
 
 ## Required disclaimer (end of caption, or last carousel slide)
 > Educational only, not tax or legal advice. Policy features, riders and guarantees vary by carrier and
-> state and are subject to underwriting. Edwin Abad, licensed insurance agent, CA Lic. #________.
+> state and are subject to underwriting. Edwin Abad, licensed insurance agent, CA Lic. #4379917.
 
 ## Output format for compliance.md in each post folder
 ```

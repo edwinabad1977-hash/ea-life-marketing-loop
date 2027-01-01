@@ -1,0 +1,1 @@
+- final.mp4: full raw clip (29.05s) + 2s end card, 1080x1920 H.264, [TEXT] overlays timed by word share. tools/edit_video.py
