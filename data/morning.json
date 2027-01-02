@@ -1,21 +1,69 @@
 {
-  "_comment": "SAMPLE DATA so you can see the layout. The loop overwrites this file every run.",
-  "date": "Tue 7:00",
+  "date": "Fri 1/1",
   "agents_running": 36,
   "what_worked": [
-    {"platform": "tiktok", "title": "VGLI after 60: the price jump nobody warns you about", "views": "48.2k", "detail": "212 comments, 19 'VGLI' DMs", "leads": 14}
+    {
+      "platform": "instagram",
+      "title": "VGLI beneficiary check (San Diego reel, Dec 3)",
+      "views": "n/a",
+      "detail": "6 likes, 0 comments \u2014 best post of the month",
+      "leads": 0
+    }
   ],
-  "booked": [
-    {"time": "10:00", "name": "Marcus R.", "note": "VGLI conversion"},
-    {"time": "13:30", "name": "Dana T.", "note": "mortgage protection"},
-    {"time": "16:00", "name": "James K.", "note": "term vs IUL"}
-  ],
-  "funnel": {"leads": 31, "booked": 9, "showed": 7, "apps": 3},
+  "booked": [],
+  "funnel": {
+    "leads": 12,
+    "booked": 0,
+    "showed": 0,
+    "apps": 0
+  },
   "needs_you": [
-    {"text": "Commenter shared a health condition on the living-benefits post — hidden, reply drafted"}
+    {
+      "text": "Your GHL bot is still messaging 2 people tagged 'stop bot' (one thread: 204 unread). Turn it off for those contacts in Conversation AI settings."
+    },
+    {
+      "text": "6 'human handover' Instagram threads (29 unread) got 'I don't have the answer' and no follow-up."
+    },
+    {
+      "text": "People ask 'is this you or AI?' \u2014 the bot calls itself 'Sarah' under your name. Consider a clear AI disclosure in its first message."
+    },
+    {
+      "text": "8 unnamed contacts appeared Dec 28\u201329 \u2014 check for a form test, import or spam."
+    },
+    {
+      "text": "VGLI post + newsletter need VA facts confirmed (VA site blocked here)."
+    },
+    {
+      "text": "Instagram and Facebook connections in GHL expire Feb 4 \u2014 reconnect."
+    },
+    {
+      "text": "6 drafts waiting for approval \u2014 queue/pending/APPROVAL.md"
+    }
   ],
   "waiting": [
-    {"platform": "tiktok", "title": "SGLI ends 120 days after you separate. Then what?"},
-    {"platform": "instagram", "title": "Term vs whole life in 5 slides"}
+    {
+      "platform": "tiktok",
+      "title": "Day 2 \u2014 Who needs life insurance (AI, caf\u00e9)"
+    },
+    {
+      "platform": "tiktok",
+      "title": "VGLI holiday ends Jan 31 (AI, vineyard)"
+    },
+    {
+      "platform": "instagram",
+      "title": "Day 3 \u2014 DIME carousel"
+    },
+    {
+      "platform": "instagram",
+      "title": "Day 4 \u2014 What sets your price carousel"
+    },
+    {
+      "platform": "tiktok",
+      "title": "Day 5 \u2014 Beneficiaries (you film)"
+    },
+    {
+      "platform": "email",
+      "title": "Newsletter \u2014 VGLI bill comes back in February"
+    }
   ]
 }

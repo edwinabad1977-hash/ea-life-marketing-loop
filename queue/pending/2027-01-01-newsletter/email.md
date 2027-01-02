@@ -62,5 +62,5 @@ Click unsubscribe below and you won't get another one.* [GHL unsubscribe link me
 ## Notes for compliance-check / approval-desk
 - No premium quoted, no carrier named, no VA seal or logo, no promise of approval or rates.
 - One CTA only (15-min callback link, GHL calendar "VGLI Callback - 15 min").
-- Body word count: 195 (greeting through sign-off, excluding the [UNVERIFIED] tags).
+- Body word count: 195 (greeting through sign-off).
 - Unsubscribe link must be the GHL merge field for the opted-in list (CAN-SPAM); a physical mailing address is also required in the footer before sending — not in the files, Edwin to supply.
