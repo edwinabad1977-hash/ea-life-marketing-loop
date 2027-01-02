@@ -14,3 +14,5 @@ data/insights.json
 data/community-log.json
 data/reply-drafts.md
 clients/
+data/insights-*.json
+data/next-week.json
