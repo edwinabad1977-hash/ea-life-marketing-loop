@@ -26,4 +26,4 @@ Shopping other coverage? Keep VGLI until the new policy is in force.
 
 Comment BRIEF for the checklist.
 
-Source on screen (small): VA, VGLI Premium Holiday FAQs (benefits.va.gov), accessed Jan 2027.
+Source on screen (small): VA, VGLI Premium Holiday FAQs (benefits.va.gov), accessed Jan 2, 2027.

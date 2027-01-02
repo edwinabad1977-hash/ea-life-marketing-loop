@@ -1,6 +1,6 @@
-STATUS: YELLOW — OPEN (cannot go GREEN until the VA facts are checked)
+STATUS: GREEN
 ISSUES:
-- [YELLOW→fixed] On-screen source line carried an internal note → cleaned.
-- [YELLOW-open] Holiday end date (Jan 31, 2027), "billing resumes after", and "a balance owed from before the holiday must still be paid or coverage can lapse" come only from search summaries; VA's FAQ page was unreachable from this session. Confirm on benefits.va.gov before approval; if the past-due rule isn't on VA's page, change the line to "check your VA statement for any balance" (re-record voice, ~2 credits).
-- "Not affiliated with or endorsed by the VA" line: OK. AI-avatar disclosure present. No seal/logo.
+- [YELLOW→fixed] On-screen source line carried an internal note → cleaned; access date Jan 2, 2027.
+- [verified 2027-01-02 on benefits.va.gov/insurance/vgli_premium_holiday_faqs.asp] Holiday Nov 1, 2026 – Jan 31, 2027; deductions/AutoPay resume automatically afterward; "the Premium Holiday does not eliminate any past-due balances… must still be paid… to ensure your coverage remains active"; no holiday for other programs.
+- "Check your payment method" is still sound advice (bank bill-pay and changed cards don't resume themselves). AI-avatar disclosure present; "Not affiliated with or endorsed by the VA" kept; no seal/logo.
 DISCLAIMER: present
